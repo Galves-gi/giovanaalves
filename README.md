@@ -1,4 +1,4 @@
-## PortFolioy
+## PortFolio
 # Tecnoligias
 - React Bits
 - TailWind

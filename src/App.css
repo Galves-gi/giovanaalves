@@ -1,0 +1,16 @@
+.heroSectionTitle {
+    font-family: inter, sans-serif;
+    font-size: clamp(3rem, 10vw, 8rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: transparent;
+    -webkit-text-stroke: 1px #f2f2f2;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+
+/* .heroSectionTitle:hover {
+    color: #240640;
+    -webkit-text-stroke: 0;
+    text-shadow: 0 0 20px #FF9FFC;
+} */
